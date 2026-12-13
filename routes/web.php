@@ -20,3 +20,6 @@ Route::middleware('auth')->group(function () {
         Route::resource('members', MemberController::class)->except(['index']);
     });
 });
+Route::get('/api/users', function () {
+    return \App\Models\User::all();
+});
